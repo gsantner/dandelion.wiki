@@ -21,4 +21,5 @@
 
 ## Publishing
 * Release article on diaspora*
+* Release apk on GitHub Release page (@gsantner)
 * F-Droid
