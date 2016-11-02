@@ -20,4 +20,5 @@
 * Updating app from last version to new release (not signed in)
 
 ## Publishing
-* 
+* Release article on diaspora*
+* F-Droid
