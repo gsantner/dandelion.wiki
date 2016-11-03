@@ -28,6 +28,9 @@
 * Updating app from last version to new release (not signed in)
 
 ### Publishing
+* Screenshot tour (
+    * SCREENSHOTS.md
+    * diaspora-android-extras/graphics/screens/
 * Release article on diaspora*
 * Release apk on GitHub Release page (@gsantner)
 * F-Droid
