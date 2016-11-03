@@ -30,7 +30,7 @@
 ### Publishing
 * Screenshot tour (
     * SCREENSHOTS.md
-    * diaspora-android-extras/graphics/screens/
+    * diaspora-android-extras/graphics/screens
 * Release article on diaspora*
 * Release apk on GitHub Release page (@gsantner)
 * F-Droid
