@@ -1,4 +1,4 @@
-[GitHub](https://github.com/Diaspora-for-Android/dandelion) | [Translate](https://crowdin.com/project/diaspora-for-android/invite) | [Matrix](https://matrix.to/#/#dandelion:matrix.org)
+[GitHub](https://github.com/Diaspora-for-Android/dandelion) | [Translate](https://lonamiwebs.github.io/stringlate/translate?git=https%3A%2F%2Fgithub.com%2Fdiaspora-for-android%2Fdandelion.git&mail=gro.xobliam@@ssof+rentnasg) | [Matrix](https://matrix.to/#/#dandelion:matrix.org)
 # dandelion\* - v1.1.1 update released
 
 Release incoming - We are happy to announce the release of the **v1.1.1** update of #dandelion!
@@ -20,15 +20,14 @@ This is an unofficial webview based client for the community-run, distributed so
 - Translation updates
 
 ## Contributions
-If you want to contribute translations to the project, visit: <https://crowdin.com/project/diaspora-for-android/invite>.
-If the language you want to translate into isn’t listed, please contact us.
+If you want to contribute translations to the project, it's recommended to use Stringlate: [![Translate - with Stringlate](https://img.shields.io/badge/stringlate-translate-green.svg)](https://lonamiwebs.github.io/stringlate/translate?git=https%3A%2F%2Fgithub.com%2Fdiaspora-for-android%2Fdandelion.git&mail=gro.xobliam@@ssof+rentnasg)
 Currently dandelion\* is developed by one core developer ([gsantner](/people?q=gsantner%40pod.geraspora.de)).
 
 You can help us, even if you don't know how to code:
 * Artwork
 * Design ideas
 * Infrastructure/Hosting/Services
-* Translations [![Translate - with Stringlate](https://img.shields.io/badge/stringlate-translate-green.svg)](https://lonamiwebs.github.io/stringlate/translate?git=https%3A%2F%2Fgithub.com%2Fdiaspora-for-android%2Fdandelion.git&mail=gro.xobliam@@ssof+rentnasg)
+* Translations 
 * Share this post or create a new one
      * Blog about your experience 
      * We'd like to know what you think
