@@ -1,7 +1,7 @@
 [GitHub](https://github.com/Diaspora-for-Android/dandelion) | [Translate](https://crowdin.com/project/diaspora-for-android/invite) | [Matrix](https://matrix.to/#/#dandelion:matrix.org)
-# dandelion\* - v1.0.0 update released
+# dandelion\* - v1.1.1 update released
 
-We are happy to announce the release of the **v1.0.0** update of #dandelion!
+Release incoming - We are happy to announce the release of the **v1.1.1** update of #dandelion!
 ![Blowball](https://pod.geraspora.de/uploads/images/scaled_full_cf6ae2cdaf9e9677fba0.jpg)
 
 ## General
@@ -12,37 +12,32 @@ This is an unofficial webview based client for the community-run, distributed so
 - See [Screenshots](https://github.com/Diaspora-for-Android/dandelion/blob/master/SCREENSHOTS.md)
 
 ## Changelog 
-..since our last post (v0.2.5)  
+..since our last post (v1.0.0)  
 
-- Added AMOLED mode
-- Improved NavDrawer
-- Improved Shared by notice
-- Use opoc/Helpers,AdBlock
-- Fixed #156 #158 #159
-- Added chinese traditional language
-- Added NavSlider option: Statistics
-- Fix bottom bar hint text background color (Fix #157)
-- Color improvements
+- Latest Library and SDK versions
+- Launcher shortcuts (>= Android Nougat required) 
+- App Icon is now adaptive (>= Android Oreo required)
+- Translation updates
 
 ## Contributions
-If you want to contribute translations to the project, visit: <https://crowdin.com/project/diaspora-for-android/invite>.
-If the language you want to translate into isn’t listed, please contact us.
+If you want to contribute translations to the project, it's recommended to use Stringlate: [![Translate - with Stringlate](https://img.shields.io/badge/stringlate-translate-green.svg)](https://lonamiwebs.github.io/stringlate/translate?git=https%3A%2F%2Fgithub.com%2Fdiaspora-for-android%2Fdandelion.git&mail=gro.xobliam@@ssof+rentnasg)
 Currently dandelion\* is developed by one core developer ([gsantner](/people?q=gsantner%40pod.geraspora.de)).
 
 You can help us, even if you don't know how to code:
 * Artwork
 * Design ideas
 * Infrastructure/Hosting/Services
-* Translations
+* Translations 
 * Share this post or create a new one
      * Blog about your experience 
      * We'd like to know what you think
+* [More information](https://gsantner.net/supportme/?project=dandelion&ref=diaspora)
 
 **We are also happy about any other kind of contributions, visit our [GitHub Page](https://github.com/Diaspora-for-Android/dandelion) for more information.**
 
 ## Credits
 
-* Maintainers ([@gsantner](https://gsantner.github.io), [@vanitasvitae](https://github.com/vanitasvitae))
+* Maintainers ([@gsantner](https://gsantner.net/), [@vanitasvita](https://vanitasvitae.github.io/))
 * [Contributors](https://github.com/Diaspora-for-Android/dandelion/blob/master/CONTRIBUTORS.txt)
 * [Blowball image](https://www.flickr.com/photos/125343440@N08/17222209020)
 
